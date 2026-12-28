@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#000}</style><canvas id=o></canvas>
+<script type=importmap>{"imports":{"three":"./motor/three/three.module.js","motor":"./motor/motor.js"}}</script>
+<script>window.PALAVRAS=[]</script><script src=palavras.js></script>
+<script type=module>
+import {montar} from 'motor';import V from './cenas.js';
+montar(V).catch(e=>{console.error(e.stack||String(e));window.falhou=1});
+</script>

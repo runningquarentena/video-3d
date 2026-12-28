@@ -1,0 +1,4 @@
+three.js: licença MIT (three/LICENSE).
+Inter: Copyright 2016-2023 The Inter Project Authors (github.com/rsms/inter), SIL Open Font License 1.1 (openfontlicense.org). Recorte de caracteres.
+Instrument Serif Italic ("Destaque"): Copyright The Instrument Serif Project Authors (github.com/Instrument/instrument-serif), SIL Open Font License 1.1. Recorte de caracteres.
+Baixados na hora do uso, não incluídos: sherpa-onnx (Apache 2.0), voz Piper pt_BR faber (dados CC0), transcritor NVIDIA FastConformer em português (CC BY 4.0).
