@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Skill video-3d</title>
+<meta name="claude:search" content="Página de instalação e tutorial da skill video-3d, que faz vídeo curto vertical em 3D com voz, legenda e som. Mostra um vídeo feito pela própria skill que ensina a instalar, três jeitos de instalar com botões de copiar, pedidos prontos, requisitos, as cinco regras e solução de problemas. Visual de página de repositório com uma conversa de chat.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#1f1e1b);--card:light-dark(#ffffff,#292824);--sub:light-dark(#f1efe8,#262521);--ink:light-dark(#23211d,#f3f0e8);--mut:light-dark(#69645a,#b0aa9d);--line:light-dark(#dcd8cc,#403e37);--clay:light-dark(#b9512f,#e58a68);--fill:#b9512f;--go:#1f7f3b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1080px;margin:auto;padding-inline:max(20px,4vw)}section{padding-block:clamp(36px,5vw,60px);border-top:1px solid var(--line)}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(27px,3.6vw,36px);margin-bottom:10px}h3{font-size:17px;margin:0 0 4px}p{margin:0 0 14px;max-width:66ch}.m{color:var(--mut)}
+a{color:var(--clay);text-underline-offset:3px}code,pre,.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px}
+button,.btn{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+button:hover,.btn:hover{border-color:var(--mut)}:focus-visible{outline:3px solid var(--clay);outline-offset:2px}.go{background:var(--go);border-color:var(--go);color:#fff}
+.copy{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;background:var(--sub);border:1px solid var(--line);border-radius:10px;padding:8px 8px 8px 14px;margin:10px 0}.copy code{overflow-wrap:anywhere;line-height:1.5}.copy button{min-height:40px;padding:0 14px;font-size:14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}header .w{display:flex;align-items:center;gap:22px;min-height:56px}
+.repo{font-size:16px;white-space:nowrap}.repo b{font-weight:600}nav{display:flex;gap:18px;margin-left:auto}nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:12px 0}nav a:hover{text-decoration:underline}
+@media(max-width:640px){nav a:not(:first-child){display:none}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(30px,5vw,60px)}
+h1{font-size:clamp(36px,5.2vw,52px);line-height:1.05;margin-bottom:16px}.hero p{font-size:18px}.acts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 16px}
+.chat{padding:18px;display:grid;gap:16px}.me{justify-self:end;background:var(--sub);border-radius:16px 16px 4px 16px;padding:11px 15px;max-width:92%}.me mark{background:none;color:var(--clay);font-weight:600}
+.ans{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:16px;align-items:end}.ans video{width:100%;aspect-ratio:9/16;border-radius:12px;background:#000;display:block}.ans p{font-size:15px;margin-bottom:8px}
+.comp{border:1px solid var(--line);border-radius:14px;padding:11px 14px;color:var(--mut);display:flex;justify-content:space-between;align-items:center;font-size:15px}.comp i{width:32px;height:32px;border-radius:9px;background:var(--fill);display:grid;place-items:center}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){.ans{grid-template-columns:minmax(0,1fr)}.ans video{max-width:230px}}
+</style>
+<header><div class="w"><div class="repo mono">marlonrkn / <b>video-3d</b></div><nav><a href="#instalar">Instalar</a><a href="#usar">Usar</a><a href="#precisa">O que precisa</a><a href="#ajuda">Deu erro?</a></nav></div></header>
+
+<main><div class="w hero"><div>
+<h1>Você dá o tema. O Claude faz o vídeo.</h1>
+<p>A <b>video-3d</b> é uma skill: uma receita que o Claude segue. Ele escreve o roteiro, testa a voz, monta as cenas em 3D e entrega o vídeo vertical, sem gravar e sem editar.</p>
+<div class="acts"><a class="btn go" href="#instalar">Instalar agora</a><a class="btn" href="#usar">Ver como usar</a></div>
+<p class="m" style="font-size:15px">Gratuita. É a receita do vídeo “Esses erros eu já cometi por você”.</p></div>
+<div class="box chat" role="group" aria-label="Exemplo de conversa com a skill">
+<div class="me">Usa a skill <mark>video-3d</mark> e explica como instalar você mesma.</div>
+<div class="ans"><video controls playsinline preload="metadata" poster="instalar.jpg" src="instalar.mp4" aria-label="Vídeo feito pela própria skill que ensina a instalar em três passos, com narração e legenda"></video><div><p>Pronto. 28 segundos, com voz, legenda e som.</p><p class="m">Foi a própria skill que fez este vídeo, com a voz gratuita. Aperte o play e siga os três passos.</p></div></div>
+<div><p style="margin:0;font-size:15px;font-weight:600">O endereço para colar</p><div class="copy" style="margin-bottom:0"><code>https://github.com/runningquarentena/video-3d</code><button data-c>Copiar</button></div></div>
+<div class="comp" aria-hidden="true"><span>Agora faz um sobre…</span><i><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V3M4 7l4-4 4 4"/></svg></i></div>
+</div></div>
+
+<style>
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);overflow-x:auto;padding:0 10px}.tabs button{border:0;background:none;border-radius:0;border-bottom:3px solid transparent;min-height:52px;padding:0 12px;white-space:nowrap;font-weight:500;color:var(--mut);flex:none}.tabs [aria-selected=true]{border-color:var(--fill);color:var(--ink);font-weight:600}.tabs button:focus-visible{outline-offset:-4px}
+.pane{padding:clamp(18px,3vw,30px)}ol.st{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:20px}ol.st>li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);gap:14px}ol.st>li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--fill);color:#fff;font-weight:600;display:grid;place-items:center}ol.st p{margin:0}
+</style>
+<section id="instalar"><div class="w"><h2>Instalar</h2><p class="m">Escolha um jeito só e faça no computador, pelo site ou pelo aplicativo. Depois de instalada, ela funciona também no celular.</p>
+<div class="box"><div class="tabs" role="tablist" aria-label="Jeitos de instalar"><button role="tab" id="t1" aria-controls="p1" aria-selected="true">Aplicativo</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Arquivo</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Claude Code</button></div>
+<div class="pane" role="tabpanel" id="p1" aria-labelledby="t1"><ol class="st">
+<li><div><h3>Ligue a criação de arquivos</h3><p>No Claude, abra Configurações, depois Recursos (<i>Settings, Capabilities</i>), e ative a execução de código e criação de arquivos.</p></div></li>
+<li><div><h3>Adicione o endereço da skill</h3><p>Abra Personalizar, depois Plugins (<i>Customize, Plugins</i>), escolha Adicionar marketplace (<i>Add marketplace</i>) e cole:</p><div class="copy"><code>https://github.com/runningquarentena/video-3d</code><button data-c>Copiar</button></div></div></li>
+<li><div><h3>Escolha a video-3d e instale</h3><p>Ela aparece na lista de plugins. Dependendo da versão, o botão diz Instalar ou Adicionar (<i>Install</i> ou <i>Add</i>). Depois, abra uma conversa nova.</p></div></li></ol></div>
+<div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden><ol class="st">
+<li><div><h3>Baixe o arquivo</h3><p>Não descompacte. O Claude recebe o .zip do jeito que está.</p><p style="margin-top:10px"><a class="btn go" href="https://github.com/runningquarentena/video-3d/raw/main/video-3d.zip">Baixar video-3d.zip</a></p></div></li>
+<li><div><h3>Ligue a criação de arquivos</h3><p>Em Configurações, depois Recursos (<i>Settings, Capabilities</i>), ative a execução de código e criação de arquivos.</p></div></li>
+<li><div><h3>Envie para o Claude</h3><p>Abra Plugins, clique em Adicionar (<i>Add</i>), escolha enviar plugin (<i>Upload plugin</i>) e selecione o arquivo. Se o seu menu ainda mostra Skills, use o botão + e depois <i>Upload a skill</i>.</p></div></li></ol></div>
+<div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden><p>Para quem já usa o Claude Code. Cole um comando de cada vez:</p>
+<div class="copy"><code>/plugin marketplace add runningquarentena/video-3d</code><button data-c>Copiar</button></div><div class="copy"><code>/plugin install video-3d@marlonrkn</code><button data-c>Copiar</button></div><p class="m" style="margin-top:14px">No seu computador, ele também precisa de Python 3 e ffmpeg.</p></div></div>
+<p class="m" style="margin-top:14px;font-size:15px">Os nomes dos menus podem mudar conforme a versão e o idioma. A Anthropic não revisa plugins adicionados por endereço, então instale só de quem você confia.</p></div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:start}@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.ask{padding:16px 16px 6px;margin-bottom:12px}.ask h3{font-size:16px}.ask .copy code{font-family:Inter,system-ui,sans-serif;font-size:15px}
+.time{display:grid;gap:0;margin:0;padding:0;list-style:none}.time li{position:relative;padding:0 0 22px 30px}.time li::before{content:"";position:absolute;left:4px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--fill)}.time li:not(:last-child)::after{content:"";position:absolute;left:9px;top:24px;bottom:-4px;width:2px;background:var(--line)}.time p{margin:0;color:var(--mut);font-size:15px}
+</style>
+<section id="usar"><div class="w"><h2>Usar</h2><p class="m">Abra uma conversa nova e peça como se falasse com uma pessoa. Copie um destes e troque o tema.</p>
+<div class="two" style="margin-top:22px"><div id="asks"></div><div><h3 style="margin-bottom:16px">O que acontece depois do pedido</h3><ol class="time">
+<li><h3>Ele mostra o roteiro</h3><p>Você muda o que quiser. Nada é gravado sem o seu ok, a não ser que você diga para seguir direto.</p></li>
+<li><h3>A voz passa no teste</h3><p>Ele confere se cada palavra saiu certa. Se gaguejou, refaz a frase.</p></li>
+<li><h3>As cenas são montadas</h3><p>Um objeto 3D por frase, mexendo no tempo da fala. Ele olha as fotos e corrige.</p></li>
+<li><h3>O vídeo é gravado</h3><p>É a parte mais demorada: uns 15 segundos para cada segundo de vídeo.</p></li>
+<li><h3>Você recebe tudo</h3><p>MP4 vertical em 1080x1920, título, legenda para postar e capa.</p></li></ol>
+<p class="m" style="font-size:15px">Conte de 15 a 30 minutos por vídeo.</p></div></div></div></section>
+
+<style>.need{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}.need div{padding:22px}.need div+div{border-left:1px solid var(--line)}.need p{font-size:15px;margin:0;color:var(--mut)}@media(max-width:760px){.need{grid-template-columns:minmax(0,1fr)}.need div+div{border-left:0;border-top:1px solid var(--line)}}
+table{width:100%;border-collapse:collapse;font-size:15px}td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top}tr:first-child td{border-top:0}td:first-child{font-weight:600;width:32%}td:last-child{color:var(--mut)}.files svg{width:16px;height:16px;vertical-align:-2px;margin-right:9px;fill:var(--mut)}.files td:first-child{font:500 14px/1.6 "JetBrains Mono",monospace;width:46%}.files .dir svg{fill:var(--clay)}.hd{padding:12px 16px;background:var(--sub);border-bottom:1px solid var(--line);border-radius:12px 12px 0 0;font-weight:600;font-size:15px}</style>
+<section id="precisa"><div class="w"><h2>O que precisa</h2>
+<div class="box need" style="margin:20px 0 26px"><div><h3>Conta no Claude</h3><p>Funciona a partir do plano gratuito. Um vídeo gasta bastante do limite, então no gratuito pode não terminar de uma vez.</p></div><div><h3>Um tema</h3><p>Curiosidade, produto, dica ou aula rápida. Quanto mais específico, melhor.</p></div><div><h3>Uma voz, se quiser</h3><p>Já vem uma gratuita, um pouco robótica. Fica bem melhor com a sua: grave o roteiro no celular e mande o áudio.</p></div></div>
+<div class="two" style="gap:20px"><div class="box files"><div class="hd mono">video-3d / main</div><table><tbody id="files"></tbody></table></div><div class="box"><div class="hd">As ferramentas que ele usa, todas gratuitas</div><table><tbody id="tools"></tbody></table></div></div>
+<p class="m" style="margin-top:14px;font-size:15px">Você não instala nenhuma delas no aplicativo. O Claude cuida disso na primeira vez.</p></div></section>
+
+<style>.rules{background:var(--fill);color:#fff;border:0}.rules h2{max-width:20ch}.rules p{color:#fff}.rules table{margin-top:20px;font-size:16px}.rules td{border-color:rgba(255,255,255,.35);padding:16px 0}.rules td:first-child{font:600 clamp(19px,2.4vw,24px)/1.25 "Source Serif 4",Georgia,serif;width:42%;padding-right:20px}.rules td:last-child{color:#fff}@media(max-width:560px){.rules tr{display:block;border-top:1px solid rgba(255,255,255,.35);padding:14px 0}.rules td,.rules td:first-child{display:block;width:auto;border:0;padding:2px 0}}</style>
+<section class="rules" id="regras"><div class="w"><h2>Cinco erros que ela não deixa você repetir</h2><p>Cada regra veio de um vídeo que ficou ruim. Se uma falha, ele não grava.</p><table><tbody id="rules"></tbody></table></div></section>
+
+<style>details{border-top:1px solid var(--line)}details:first-of-type{border-top:0}summary{cursor:pointer;font-weight:600;padding:16px;min-height:52px}details p{padding:0 16px 6px;color:var(--mut)}footer{border-top:1px solid var(--line);padding-block:28px;font-size:15px;color:var(--mut)}</style>
+<section id="ajuda"><div class="w"><h2>Deu erro?</h2><div class="box" style="margin-top:18px" id="faq"></div></div></section></main>
+<footer><div class="w"><p>Feito por Marlon RKN com o Claude. Projeto independente, sem ligação com a Anthropic nem com o GitHub.</p><p>Ao postar, marque o vídeo como conteúdo gerado por IA. Só use voz sua ou de quem autorizou.</p></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+$('asks').innerHTML=[['O básico','Usa a skill video-3d e faz um vídeo de 30 segundos explicando por que o gelo boia.'],['Com a sua voz','Usa a skill video-3d. Escreve o roteiro sobre como escolher um fone, me mostra, e eu te mando o áudio com a minha voz.'],['Para vender um produto','Usa a skill video-3d e faz um vídeo de 25 segundos mostrando o problema que o meu produto resolve. O produto é uma garrafa térmica de 1 litro.'],['Para mudar uma parte','A terceira cena ficou confusa. Troca o objeto e grava só ela de novo.']].map(([a,b])=>`<div class="box ask"><h3>${a}</h3><div class="copy"><code>${b}</code><button data-c>Copiar</button></div></div>`).join('');
+const rows=(i,L)=>$(i).innerHTML=L.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('');
+rows('tools',[['Three.js','Desenha os objetos e as cenas em 3D.'],['Piper, voz Faber','A voz gratuita em português.'],['Transcritor da NVIDIA','Ouve a narração e acusa gagueira ou palavra errada.'],['Chromium','Tira a foto de cada quadro do vídeo.'],['FFmpeg','Junta quadros, voz, música e efeitos no MP4.']]);
+const D='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 3.5C1 2.7 1.7 2 2.5 2h3.2l1.6 1.8h6.2c.8 0 1.5.7 1.5 1.5v7.2c0 .8-.7 1.5-1.5 1.5h-11C1.700 14 1 13.300 1 12.500z"/></svg>',A='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1h6.500L13 4.500V15H3zM4.500 2.500v11h7V6H8V2.500z" fill-rule="evenodd"/></svg>';
+$('files').innerHTML=[[1,'motor','O estúdio 3D, com 26 objetos prontos.'],[1,'scripts','Voz, som, conferência e gravação.'],[1,'exemplo','Um vídeo curto pronto para copiar.'],[0,'SKILL.md','A receita que o Claude lê.'],[0,'referencia.md','O manual das cenas.']].map(([d,n,t])=>`<tr class="${d?'dir':''}"><td>${d?D:A}${n}</td><td>${t}</td></tr>`).join('');
+rows('rules',[['Voz testada antes','A voz gaguejou no meio da frase, e ninguém tinha conferido.'],['Começo com promessa','O começo não dizia o que a pessoa ganhava, e ela ia passar direto.'],['Sem repetir imagem','O mesmo objeto voltava o tempo todo e cansava.'],['Uma frase, um objeto','Cena com duas ideias não dava tempo de entender nenhuma.'],['Um movimento por cena','Tudo se mexia junto, e o olho não sabia para onde ir.']]);
+$('faq').innerHTML=[['O Claude não usou a skill','Abra uma conversa nova e escreva o nome dela no pedido: “usa a skill video-3d”. Confira também se ela está ligada na lista de plugins.'],['Ele disse que não consegue criar arquivos','A execução de código está desligada. Ative em Configurações, Recursos (Settings, Capabilities) e comece outra conversa.'],['Ele não conseguiu baixar a voz','Na primeira vez ele busca a voz e o teste no GitHub. Se a sua conta bloqueia esse acesso, grave o roteiro no celular e mande o áudio. Ele avisa quando não puder testar a voz, e aí quem ouve é você.'],['O vídeo parou no meio','Escreva “continua a gravação de onde parou”. O que já foi gravado fica salvo nessa conversa. Se foi o limite do plano, espere ele voltar e peça o mesmo.'],['A voz ficou robótica','É a voz gratuita. Mande um áudio seu lendo o roteiro e peça para trocar.'],['Não gostei de uma cena','Diga qual e o que incomodou. Ele refaz só aquela cena.']].map(([a,b])=>`<details><summary>${a}</summary><p>${b}</p></details>`).join('');
+const T=[...document.querySelectorAll('[role=tab]')],sel=t=>T.forEach(x=>{const s=x===t;x.setAttribute('aria-selected',s);x.tabIndex=s?0:-1;$(x.getAttribute('aria-controls')).hidden=!s});
+T.forEach((t,i)=>{t.onclick=()=>sel(t);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=T[(i+d+T.length)%T.length];sel(n);n.focus()}}});
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-c]');if(!b)return;const c=b.parentElement.querySelector('code');try{await navigator.clipboard.writeText(c.textContent);b.textContent='Copiado'}catch{const r=document.createRange();r.selectNodeContents(c);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecionado'}setTimeout(()=>b.textContent='Copiar',1800)});
+}</script></body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "marlonrkn",
+  "owner": { "name": "Marlon RKN" },
+  "metadata": { "description": "Skills do canal Marlon RKN" },
+  "plugins": [
+    { "name": "video-3d", "source": "./plugins/video-3d", "description": "Cria vídeo curto vertical em 3D, com voz, legenda e som, sem gravar e sem editar." }
+  ]
+}
